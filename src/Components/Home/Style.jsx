@@ -1,16 +1,25 @@
-import border from '../../Utils/Border';
-import styled from 'styled-components';
-import FontType from '../../Utils/FontType';
+import border from "../../Utils/Border";
+import styled from "styled-components";
+import FontType from "../../Utils/FontType";
 
 const ContactStyle = styled.div`
-
-@keyframes rotateHand {
-  0% { transform: rotate(0deg); }
-  25% { transform: rotate(10deg); }
-  50% { transform: rotate(0deg); }
-  75% { transform: rotate(-10deg); }
-  100% { transform: rotate(0deg); }
-}
+  @keyframes rotateHand {
+    0% {
+      transform: rotate(0deg);
+    }
+    25% {
+      transform: rotate(10deg);
+    }
+    50% {
+      transform: rotate(0deg);
+    }
+    75% {
+      transform: rotate(-10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
 
   display: flex;
   flex-direction: column;
@@ -33,11 +42,11 @@ const ContactStyle = styled.div`
     p {
       ${FontType.p};
     }
-    strong, em {
+    strong,
+    em {
       ${FontType.strong};
     }
   }
-
 
   & .HomePage-Presentation {
     display: flex;
@@ -51,10 +60,10 @@ const ContactStyle = styled.div`
     gap: 20px;
     padding-right: 2%;
     width: 100%;
-      h2 strong {
+    h2 strong {
       ${FontType.h2};
     }
-      h3 {
+    h3 {
       padding-bottom: 50px;
     }
     & .HomePage-Presentation__Hand {
@@ -108,7 +117,7 @@ const ContactStyle = styled.div`
         padding: 2%;
         width: auto;
         text-align: center;
-        background: rgba(153,153,153,.3);
+        background: rgba(153, 153, 153, 0.3);
       }
     }
     p {
@@ -116,18 +125,15 @@ const ContactStyle = styled.div`
     }
   }
 
-
-
   /* Version tablette */
   @media only screen and (max-width: 992px) {
     & .HomePage-Presentation img {
-        width: 30%;
+      width: 30%;
     }
     & .HomePage-Presentation__Texte h3 {
-        padding: 10px;
+      padding: 10px;
     }
   }
-
 
   /* Version mobile */
   @media only screen and (max-width: 767px) {
@@ -147,7 +153,7 @@ const ContactStyle = styled.div`
 
   /* Tres petits ecrans */
   @media only screen and (max-width: 430px) {
-    & .HomePage-Presentation__Texte :nth-child(-n+4):not(strong):not(em) {
+    & .HomePage-Presentation__Texte :nth-child(-n + 4):not(strong):not(em) {
       display: block;
     }
   }
